@@ -19,6 +19,7 @@ app.use(express.json());
 // =========================
 mongoose
   .connect("mongodb://127.0.0.1:27017/property_registration")
+  //.connect("mongodb+srv://padampallenivratti_db_user:sUEIsMvIf0fkteRB@cluster0.l2lf7hv.mongodb.net/?appName=Cluster0")
   .then(() => console.log("✅ MongoDB Connected"))
   .catch((err) => console.log("❌ MongoDB Error:", err));
 
